@@ -6,11 +6,12 @@
 
 [Bounty page](https://make.fun/bounty/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde)
 
-A reusable cold email formula for the make.fun bounty: three subject
-line angles, a trigger-based opener with clear placeholders, one
-low-friction call to action, and a day-3 follow-up. Works for any
-product once a rep fills in a real trigger, a quantified pain, and
-one peer result.
+A reusable cold email formula for the make.fun bounty, built around a
+binary reply. The prospect answers 1 for a short breakdown or 2 to
+close the loop, and that same choice carries the subject line, the
+call to action, and the day-3 follow-up. Six blanks cover the trigger,
+the leak, a peer, and a provable result, each with a filled example so
+a rep can copy the shape for any product.
 
 Run it:
 
